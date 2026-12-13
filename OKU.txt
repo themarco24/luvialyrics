@@ -1,0 +1,8 @@
+luvialyrics.jar nasıl çıkarılır (Java 21 ve Gradle 8.10 gerekir):
+  Bu klasörde:  gradle build
+  Çıktı:        build/libs/luvialyrics.jar
+
+Kurulum istemiyorsan: klasörün içindekileri bir GitHub reposuna yükle (.github klasörü dahil),
+Actions sekmesinde build bitince "luvialyrics" dosyasını indir.
+
+Oyunda: Fabric Loader + Fabric API (1.21.1). L tuşu açar/kapatır. Şarkı algılama sadece Windows.

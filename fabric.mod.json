@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "luvialyrics",
+  "version": "1.0.0",
+  "name": "Luvia Lyrics",
+  "description": "Çalan şarkının sözleri havada süzülür. L ile aç/kapat. (Sadece Windows)",
+  "authors": ["Luvia"],
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.luvia.lyrics.LuviaLyrics"] },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "1.21.1", "java": ">=21", "fabric-api": "*" }
+}
